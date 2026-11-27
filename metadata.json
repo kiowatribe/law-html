@@ -2,7 +2,7 @@
   "meta": {
     "build": {
       "build-date": "2026-11-27",
-      "codified-date": "2026-09-10",
+      "codified-date": "2026-10-10",
       "platform": {
         "reproducible": "true",
         "version": "2.23.6"
@@ -14,7 +14,7 @@
           "name": "kiowatribe/law-xml"
         },
         {
-          "commit": "92a3da73db99667b218b5431416ac053e8b2660b",
+          "commit": "9b5d7533513b685496b8fc00aceb6ad746465227",
           "name": "kiowatribe/law-xml-codified"
         }
       ],
